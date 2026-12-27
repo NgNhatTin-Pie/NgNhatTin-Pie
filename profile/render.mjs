@@ -731,7 +731,7 @@ async function renderFooter(mode, pal) {
 }
 
 function pic(name, widthAttr, alt) {
-  return `<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg">\n  <source media="(prefers-color-scheme: light)" srcset="profile/cards/${name}-light.svg">\n  <img alt="${esc(alt)}" src="profile/cards/${name}-light.svg" width="${widthAttr}">\n</picture>`;
+  return `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/${name}-light.svg"><img alt="${esc(alt)}" src="profile/cards/${name}-light.svg" width="${widthAttr}"></picture>`;
 }
 
 const telemetry = fs.existsSync(DATA_PATH)
