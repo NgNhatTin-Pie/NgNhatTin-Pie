@@ -2,24 +2,23 @@
   "username": "NgNhatTin-Pie",
   "displayName": "Nguyễn Nhất Tín",
   "shortName": "NHAT TIN",
-  "role": "Cross-Platform Systems Architect · C++20, Web 3D & Security",
-  "location": "Ho Chi Minh City, Vietnam",
-  "tagline": "Building hardened native clients, Discord platforms & obsidian web studios",
+  "role": "Systems Architect · C++20 · Web 3D",
+  "location": "Ho Chi Minh, VN",
+  "tagline": "Systems Architect · C++20 · Web 3D",
   "avatar": {
     "file": "profile/avatar.jpg",
-    "crop": { "leftPct": 0.36, "topPct": 0.12, "sizePct": 0.30 }
+    "crop": { "leftPct": 0.26, "topPct": 0.13, "sizePct": 0.48 }
   },
   "platforms": [
-    { "key": "desktop", "title": "Desktop & Systems", "sub": "C++20 · DX11 · Kernel", "badge": "WIN64", "icon": "cplusplus" },
-    { "key": "web", "title": "Web Studio & 3D", "sub": "ESM · Three.js · CSS 2.5D", "badge": "WEBGL", "icon": "threedotjs" },
-    { "key": "discord", "title": "Discord Ecosystem", "sub": "Activity SDK · V2 Bots", "badge": "APP", "icon": "discord" },
-    { "key": "cloud", "title": "Edge & Security", "sub": "ECDH · HMAC · Cloudflare", "badge": "SEC", "icon": "cloudflare" }
+    { "key": "desktop", "title": "Native C++", "sub": "DX11 · Security", "icon": "cplusplus" },
+    { "key": "web", "title": "Web & 3D", "sub": "Three.js · UI/UX", "icon": "threedotjs" },
+    { "key": "discord", "title": "Discord SDK", "sub": "Bots · Activity", "icon": "discord" },
+    { "key": "cloud", "title": "Edge Cloud", "sub": "ECDH · HMAC", "icon": "cloudflare" }
   ],
   "about": [
-    { "msg": "feat(security): harden client ECDH, TLS validation & JS obfuscation", "date": "Today" },
-    { "msg": "perf(petit-app): interactive 3D avatar studio & starsea atlas", "date": "This week" },
-    { "msg": "ship(pienoir): launch multi-service storefront & automated bot", "date": "Last month" },
-    { "msg": "init(pienoir): founded independent engineering & creative lab", "date": "2024" }
+    { "msg": "feat: hardened C++20 client & Discord automation", "date": "2026" },
+    { "msg": "perf: Petit Planet 3D & Starsea Mini App", "date": "2026" },
+    { "msg": "init: PieNoir Studio", "date": "2024" }
   ],
   "stack": [
     { "name": "C++20", "slug": "cplusplus", "cat": "sys" },
@@ -43,7 +42,7 @@
     {
       "name": "Web-Clone-Kit",
       "url": "https://github.com/NgNhatTin-Pie/Web-Clone-Kit",
-      "desc": "High-fidelity static & dynamic site snapshotting toolkit for UI architecture research.",
+      "desc": "Static & dynamic site snapshotting toolkit.",
       "lang": "JavaScript",
       "langColor": "#F7DF1E",
       "tags": ["Node.js", "DOM", "CLI"]
@@ -51,56 +50,56 @@
     {
       "name": "resource-pack",
       "url": "https://github.com/NgNhatTin-Pie/resource-pack",
-      "desc": "Curated asset pipeline, custom shaders, audio & crisp UI sprites for game tooling.",
+      "desc": "Shaders, audio & crisp UI assets pipeline.",
       "lang": "JSON",
-      "langColor": "#22D3EE",
-      "tags": ["Shaders", "Assets", "Textures"]
+      "langColor": "#FB7185",
+      "tags": ["Shaders", "Assets", "UI"]
     },
     {
       "name": "PieNoir Studio",
       "url": "https://pienoir.site",
-      "desc": "Obsidian 2.5D digital commerce, automated Discord bots & hardened C++20 native suite.",
+      "desc": "2.5D store, Discord bots & C++20 suite.",
       "lang": "C++",
-      "langColor": "#8B5CF6",
-      "tags": ["C++20", "ECDH", "Fullstack"]
+      "langColor": "#EF4444",
+      "tags": ["C++20", "ECDH", "Web"]
     },
     {
       "name": "Petit Planet VN",
       "url": "https://pienoir.site/petit-app",
-      "desc": "Interactive 3D wardrobe companion, starsea explorer atlas & Discord Activity Mini App.",
+      "desc": "3D wardrobe & starsea explorer mini app.",
       "lang": "JavaScript",
-      "langColor": "#38BDF8",
-      "tags": ["Three.js", "Discord SDK", "UI/UX"]
+      "langColor": "#F43F5E",
+      "tags": ["Three.js", "Discord", "3D"]
     }
   ],
   "links": [
     { "label": "PieNoir", "handle": "pienoir.site", "url": "https://pienoir.site/NgNhatTin.4U", "icon": "globe" },
     { "label": "GitHub", "handle": "@NgNhatTin-Pie", "url": "https://github.com/NgNhatTin-Pie", "icon": "github" },
     { "label": "Discord", "handle": "Sộp Pie", "url": "https://discord.gg/KsaxwBYShD", "icon": "discord" },
-    { "label": "Email", "handle": "nhattindeptrai20221234@gmail.com", "url": "mailto:nhattindeptrai20221234@gmail.com", "icon": "mail" }
+    { "label": "Email", "handle": "Gmail Direct", "url": "mailto:nhattindeptrai20221234@gmail.com", "icon": "mail" }
   ],
   "palette": {
     "dark": {
-      "bg": "#070B14",
-      "surface": "#0C1222",
-      "border": "#1B2945",
-      "text": "#F1F6FF",
-      "muted": "#8DA2C6",
-      "accent": "#22D3EE",
-      "accent2": "#8B5CF6",
+      "bg": "#060405",
+      "surface": "#110609",
+      "border": "#3A1019",
+      "text": "#FFF4F5",
+      "muted": "#AE858D",
+      "accent": "#EF4444",
+      "accent2": "#DC2626",
       "gold": "#F59E0B",
-      "shades": ["#0F172A", "#164E63", "#0E7490", "#06B6D4", "#22D3EE", "#818CF8", "#C084FC"]
+      "shades": ["#1A080C", "#450A14", "#6B0F1E", "#991B1B", "#DC2626", "#EF4444", "#FB7185"]
     },
     "light": {
-      "bg": "#F6F9FF",
+      "bg": "#FFF9FA",
       "surface": "#FFFFFF",
-      "border": "#D6E2F5",
-      "text": "#0F1B33",
-      "muted": "#52668A",
-      "accent": "#0284C7",
-      "accent2": "#6D28D9",
+      "border": "#F2C6CD",
+      "text": "#18060A",
+      "muted": "#7A4952",
+      "accent": "#DC2626",
+      "accent2": "#991B1B",
       "gold": "#D97706",
-      "shades": ["#E8F0FC", "#BAE6FD", "#7DD3FC", "#38BDF8", "#0284C7", "#6366F1", "#6D28D9"]
+      "shades": ["#F8D7DC", "#FECDD3", "#FDA4AF", "#FB7185", "#F43F5E", "#DC2626", "#991B1B"]
     }
   }
 }
