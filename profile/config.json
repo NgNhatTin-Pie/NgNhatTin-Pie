@@ -1,0 +1,106 @@
+{
+  "username": "NgNhatTin-Pie",
+  "displayName": "Nguyễn Nhất Tín",
+  "shortName": "NHAT TIN",
+  "role": "Cross-Platform Systems Architect · C++20, Web 3D & Security",
+  "location": "Ho Chi Minh City, Vietnam",
+  "tagline": "Building hardened native clients, Discord platforms & obsidian web studios",
+  "avatar": {
+    "file": "profile/avatar.jpg",
+    "crop": { "leftPct": 0.36, "topPct": 0.12, "sizePct": 0.30 }
+  },
+  "platforms": [
+    { "key": "desktop", "title": "Desktop & Systems", "sub": "C++20 · DX11 · Kernel", "badge": "WIN64", "icon": "cplusplus" },
+    { "key": "web", "title": "Web Studio & 3D", "sub": "ESM · Three.js · CSS 2.5D", "badge": "WEBGL", "icon": "threedotjs" },
+    { "key": "discord", "title": "Discord Ecosystem", "sub": "Activity SDK · V2 Bots", "badge": "APP", "icon": "discord" },
+    { "key": "cloud", "title": "Edge & Security", "sub": "ECDH · HMAC · Cloudflare", "badge": "SEC", "icon": "cloudflare" }
+  ],
+  "about": [
+    { "msg": "feat(security): harden client ECDH, TLS validation & JS obfuscation", "date": "Today" },
+    { "msg": "perf(petit-app): interactive 3D avatar studio & starsea atlas", "date": "This week" },
+    { "msg": "ship(pienoir): launch multi-service storefront & automated bot", "date": "Last month" },
+    { "msg": "init(pienoir): founded independent engineering & creative lab", "date": "2024" }
+  ],
+  "stack": [
+    { "name": "C++20", "slug": "cplusplus", "cat": "sys" },
+    { "name": "Node.js", "slug": "nodedotjs", "cat": "be" },
+    { "name": "TypeScript", "slug": "typescript", "cat": "web" },
+    { "name": "JavaScript", "slug": "javascript", "cat": "web" },
+    { "name": "Python", "slug": "python", "cat": "sys" },
+    { "name": "Rust", "slug": "rust", "cat": "sys" },
+    { "name": "Three.js", "slug": "threedotjs", "cat": "web" },
+    { "name": "React", "slug": "react", "cat": "web" },
+    { "name": "Vite", "slug": "vite", "cat": "web" },
+    { "name": "Discord", "slug": "discord", "cat": "be" },
+    { "name": "SQLite", "slug": "sqlite", "cat": "be" },
+    { "name": "Cloudflare", "slug": "cloudflare", "cat": "ops" },
+    { "name": "Docker", "slug": "docker", "cat": "ops" },
+    { "name": "Linux", "slug": "linux", "cat": "ops" },
+    { "name": "Git", "slug": "git", "cat": "ops" },
+    { "name": "Actions", "slug": "githubactions", "cat": "ops" }
+  ],
+  "projects": [
+    {
+      "name": "Web-Clone-Kit",
+      "url": "https://github.com/NgNhatTin-Pie/Web-Clone-Kit",
+      "desc": "High-fidelity static & dynamic site snapshotting toolkit for UI architecture research.",
+      "lang": "JavaScript",
+      "langColor": "#F7DF1E",
+      "tags": ["Node.js", "DOM", "CLI"]
+    },
+    {
+      "name": "resource-pack",
+      "url": "https://github.com/NgNhatTin-Pie/resource-pack",
+      "desc": "Curated asset pipeline, custom shaders, audio & crisp UI sprites for game tooling.",
+      "lang": "JSON",
+      "langColor": "#22D3EE",
+      "tags": ["Shaders", "Assets", "Textures"]
+    },
+    {
+      "name": "PieNoir Studio",
+      "url": "https://pienoir.site",
+      "desc": "Obsidian 2.5D digital commerce, automated Discord bots & hardened C++20 native suite.",
+      "lang": "C++",
+      "langColor": "#8B5CF6",
+      "tags": ["C++20", "ECDH", "Fullstack"]
+    },
+    {
+      "name": "Petit Planet VN",
+      "url": "https://pienoir.site/petit-app",
+      "desc": "Interactive 3D wardrobe companion, starsea explorer atlas & Discord Activity Mini App.",
+      "lang": "JavaScript",
+      "langColor": "#38BDF8",
+      "tags": ["Three.js", "Discord SDK", "UI/UX"]
+    }
+  ],
+  "links": [
+    { "label": "PieNoir", "handle": "pienoir.site", "url": "https://pienoir.site/NgNhatTin.4U", "icon": "globe" },
+    { "label": "GitHub", "handle": "@NgNhatTin-Pie", "url": "https://github.com/NgNhatTin-Pie", "icon": "github" },
+    { "label": "Discord", "handle": "Sộp Pie", "url": "https://discord.gg/KsaxwBYShD", "icon": "discord" },
+    { "label": "Email", "handle": "nhattindeptrai20221234@gmail.com", "url": "mailto:nhattindeptrai20221234@gmail.com", "icon": "mail" }
+  ],
+  "palette": {
+    "dark": {
+      "bg": "#070B14",
+      "surface": "#0C1222",
+      "border": "#1B2945",
+      "text": "#F1F6FF",
+      "muted": "#8DA2C6",
+      "accent": "#22D3EE",
+      "accent2": "#8B5CF6",
+      "gold": "#F59E0B",
+      "shades": ["#0F172A", "#164E63", "#0E7490", "#06B6D4", "#22D3EE", "#818CF8", "#C084FC"]
+    },
+    "light": {
+      "bg": "#F6F9FF",
+      "surface": "#FFFFFF",
+      "border": "#D6E2F5",
+      "text": "#0F1B33",
+      "muted": "#52668A",
+      "accent": "#0284C7",
+      "accent2": "#6D28D9",
+      "gold": "#D97706",
+      "shades": ["#E8F0FC", "#BAE6FD", "#7DD3FC", "#38BDF8", "#0284C7", "#6366F1", "#6D28D9"]
+    }
+  }
+}
